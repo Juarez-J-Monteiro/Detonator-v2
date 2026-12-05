@@ -15,7 +15,7 @@ class Estatisticas(tk.Frame):
             bg="#262626",
             fg="white"
         )
-        self.label.pack(pady=40)
+        self.label.pack(pady=40, padx=15, anchor="w")
         
         self.botaoVoltar = tk.Button(self, text="Voltar", command=voltar_callback, font=("Impact", 19))
         self.botaoVoltar.pack()
@@ -35,7 +35,10 @@ class Estatisticas(tk.Frame):
         novoFlexFontTexto = max(9, novoFlexFontTexto)
         novoFlexFontBotao = max(9, novoFlexFontBotao)
 
-        self.label.config(font=("Impact", novoFlexFontTexto))
+        self.label.config(
+            font=("Impact", novoFlexFontTexto),
+            wraplength=max(1, largura - 30)
+                          )
         self.botaoVoltar.config(font=("Impact", novoFlexFontBotao))
 
     def atualizar(self):
