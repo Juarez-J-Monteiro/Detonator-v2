@@ -23,7 +23,7 @@ class EstadoPersistente:
             f"Média de turnos sobrevividos: {self.mediaTurnosVivos:.2f}\n"
             f"Média de bombas por partida: {self.mediaBombasPartida:.2f}\n"
             f"Causa do término: {self.causaTermino}\n"
-            f"Turno da eliminação (última partida): {self.numeroTurnoEliminado if self.numeroTurnoEliminado != -1 else "O jogador não foi eliminado"} \n"
+            f"Turno da eliminação (última partida): {self.numeroTurnoEliminado if self.numeroTurnoEliminado != -1 else "Não eliminado"} \n"
             f"Taxa de destruição de obstáculos: {self.taxaDestruicaoObstaculo:.2%}"
         )
 
