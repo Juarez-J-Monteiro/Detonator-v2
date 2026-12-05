@@ -20,8 +20,8 @@ class EstadoPersistente:
     def exibir(self): # Exibi todo o estado persistente no terminal
         return (
             f"Partidas jogadas: {self.partidasJogadas}\n"
-            f"Média de turnos sobrevividos: {self.mediaTurnosVivos}\n"
-            f"Média de bombas por partida: {self.mediaBombasPartida}\n"
+            f"Média de turnos sobrevividos: {self.mediaTurnosVivos:.2f}\n"
+            f"Média de bombas por partida: {self.mediaBombasPartida:.2f}\n"
             f"Causa do término: {self.causaTermino}\n"
             f"Turno da eliminação (última partida): {self.numeroTurnoEliminado if self.numeroTurnoEliminado != -1 else "O jogador não foi eliminado"} \n"
             f"Taxa de destruição de obstáculos: {self.taxaDestruicaoObstaculo:.2%}"
