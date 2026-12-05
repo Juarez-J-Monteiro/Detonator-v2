@@ -24,7 +24,7 @@ class EstadoPersistente:
             f"Média de bombas por partida: {self.mediaBombasPartida}\n"
             f"Causa do término: {self.causaTermino}\n"
             f"Turno da eliminação (última partida): {self.numeroTurnoEliminado if self.numeroTurnoEliminado != -1 else "O jogador não foi eliminado"} \n"
-            f"Taxa de destruição de obstáculos: {self.taxaDestruicaoObstaculo}"
+            f"Taxa de destruição de obstáculos: {self.taxaDestruicaoObstaculo:.2%}"
         )
 
     def carregar(self): # Carrega as informações do estado persistente caso exista
